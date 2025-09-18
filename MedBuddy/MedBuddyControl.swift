@@ -10,7 +10,7 @@ import SwiftUI
 import WidgetKit
 
 struct MedBuddyControl: ControlWidget {
-    static let kind: String = "com.sachin.medbuddy.MedBuddy"
+    static let kind: String = "com.sachin.medbuddyappv1.MedBuddyExtension"
 
     var body: some ControlWidgetConfiguration {
         AppIntentControlConfiguration(
